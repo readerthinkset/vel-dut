@@ -26767,7 +26767,28 @@
       "transliteration": "Goed bezig, je gaat vooruit",
       "category": "Compliments",
       "generated_at": "2026-11-28T17:00:08.527858"
+    },
+    {
+      "english": "Can I get a latte, please?",
+      "dutch": "Mag ik een latte, alsjeblieft?",
+      "transliteration": "Mag ik een LAH-teh, as-je-bleef-t",
+      "category": "Coffee Shop",
+      "generated_at": "2026-11-28T21:07:35.694100"
+    },
+    {
+      "english": "One cappuccino, please, to go.",
+      "dutch": "Eén cappuccino, alsjeblieft, mee te nemen.",
+      "transliteration": "Een kap-PU-chee-noh, as-je-bleef-t, mee teh neh-men",
+      "category": "Coffee Shop",
+      "generated_at": "2026-11-28T21:07:35.694111"
+    },
+    {
+      "english": "Do you have oat milk today?",
+      "dutch": "Hebben jullie vandaag havermelk?",
+      "transliteration": "Heb-ben jul-lie VAN-dag ha-ver-melk",
+      "category": "Coffee Shop",
+      "generated_at": "2026-11-28T21:07:35.694113"
     }
   ],
-  "last_updated": "2026-11-28T17:00:08.527860"
+  "last_updated": "2026-11-28T21:07:35.694116"
 }
