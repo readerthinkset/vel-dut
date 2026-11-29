@@ -26830,7 +26830,28 @@
       "transliteration": "Dank je, dat hielp echt enorm",
       "category": "Gratitude",
       "generated_at": "2026-11-29T17:00:53.189950"
+    },
+    {
+      "english": "Where is the classroom, please?",
+      "dutch": "Waar is het lokaal, alsjeblieft?",
+      "transliteration": "Waar is het lo-koal, al-sje-blieft?",
+      "category": "School",
+      "generated_at": "2026-11-29T21:24:23.111025"
+    },
+    {
+      "english": "I’m lost, can you help me?",
+      "dutch": "Ik ben de weg kwijt, kun je helpen?",
+      "transliteration": "Ik ben de weg kwijt, kun je hel-pen?",
+      "category": "School",
+      "generated_at": "2026-11-29T21:24:23.111036"
+    },
+    {
+      "english": "What time does class start?",
+      "dutch": "Hoe laat begint de les?",
+      "transliteration": "Hoe laat be-gint de les?",
+      "category": "School",
+      "generated_at": "2026-11-29T21:24:23.111038"
     }
   ],
-  "last_updated": "2026-11-29T17:00:53.189952"
+  "last_updated": "2026-11-29T21:24:23.111040"
 }
