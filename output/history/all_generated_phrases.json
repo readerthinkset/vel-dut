@@ -26809,7 +26809,28 @@
       "transliteration": "Kom voor je-zelf op, rus-tig",
       "category": "Strength",
       "generated_at": "2026-11-29T01:28:22.692461"
+    },
+    {
+      "english": "Thanks, I really appreciate it.",
+      "dutch": "Dank je, ik stel dit echt op prijs.",
+      "transliteration": "Dank je, ik stel dit echt op prijs",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T17:00:53.189932"
+    },
+    {
+      "english": "Thank you for helping me today.",
+      "dutch": "Dank je voor je hulp vandaag.",
+      "transliteration": "Dank je voor je hulp vandaag",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T17:00:53.189949"
+    },
+    {
+      "english": "Thanks, that was super helpful.",
+      "dutch": "Dank je, dat hielp echt enorm.",
+      "transliteration": "Dank je, dat hielp echt enorm",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T17:00:53.189950"
     }
   ],
-  "last_updated": "2026-11-29T01:28:22.692463"
+  "last_updated": "2026-11-29T17:00:53.189952"
 }
