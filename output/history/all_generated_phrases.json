@@ -26872,7 +26872,28 @@
       "transliteration": "Fou-ten ma-ken is ge-heel oké",
       "category": "Confidence",
       "generated_at": "2026-11-30T02:05:17.956598"
+    },
+    {
+      "english": "Walk straight ahead, then slow down.",
+      "dutch": "Loop rechtdoor, en ga even langzamer.",
+      "transliteration": "Loop rechtdoor, en ga eevn langzamer",
+      "category": "Directions",
+      "generated_at": "2026-11-30T21:31:48.606610"
+    },
+    {
+      "english": "Turn left at the next street.",
+      "dutch": "Sla linksaf bij de eerstvolgende straat.",
+      "transliteration": "Sla linksaf bij de eerstvolgende straat",
+      "category": "Directions",
+      "generated_at": "2026-11-30T21:31:48.606627"
+    },
+    {
+      "english": "Take the second right, go careful.",
+      "dutch": "Neem de tweede rechts, let goed op.",
+      "transliteration": "Neem de tweede rechts, let goed op",
+      "category": "Directions",
+      "generated_at": "2026-11-30T21:31:48.606628"
     }
   ],
-  "last_updated": "2026-11-30T02:05:17.956600"
+  "last_updated": "2026-11-30T21:31:48.606629"
 }
