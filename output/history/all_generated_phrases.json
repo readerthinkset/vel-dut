@@ -26851,7 +26851,28 @@
       "transliteration": "Hoe laat be-gint de les?",
       "category": "School",
       "generated_at": "2026-11-29T21:24:23.111038"
+    },
+    {
+      "english": "Breathe, and just say the next word.",
+      "dutch": "Adem in, en zeg gewoon het volgende woord.",
+      "transliteration": "A-dem in, en zeg ge-woon het vol-gen-de woord",
+      "category": "Confidence",
+      "generated_at": "2026-11-30T02:05:17.956583"
+    },
+    {
+      "english": "You’re doing fine, keep going.",
+      "dutch": "Je doet het goed, ga door.",
+      "transliteration": "Je doet het goed, ga door",
+      "category": "Confidence",
+      "generated_at": "2026-11-30T02:05:17.956597"
+    },
+    {
+      "english": "It’s okay to make mistakes.",
+      "dutch": "Fouten maken is helemaal oké.",
+      "transliteration": "Fou-ten ma-ken is ge-heel oké",
+      "category": "Confidence",
+      "generated_at": "2026-11-30T02:05:17.956598"
     }
   ],
-  "last_updated": "2026-11-29T21:24:23.111040"
+  "last_updated": "2026-11-30T02:05:17.956600"
 }
