@@ -26914,7 +26914,28 @@
       "transliteration": "Elke dag geeft weer een nieuwe kans",
       "category": "Hope",
       "generated_at": "2026-12-01T04:00:45.386362"
+    },
+    {
+      "english": "Could I have some cheese, please?",
+      "dutch": "Mag ik wat kaas, alsjeblieft?",
+      "transliteration": "Mag ik wat kaas, alsje-blieft",
+      "category": "Food",
+      "generated_at": "2026-12-01T09:29:01.532610"
+    },
+    {
+      "english": "Mmm, this soup tastes amazing!",
+      "dutch": "Héérlijk, deze soep smaakt geweldig!",
+      "transliteration": "Hay-rli jk, deze soep smaakt ge-wel-dig",
+      "category": "Food",
+      "generated_at": "2026-12-01T09:29:01.532623"
+    },
+    {
+      "english": "I love these fries, they’re perfect.",
+      "dutch": "Ik ben gek op deze friet, echt lekker.",
+      "transliteration": "Ik ben gek op deze friet, echt le-kker",
+      "category": "Food",
+      "generated_at": "2026-12-01T09:29:01.532625"
     }
   ],
-  "last_updated": "2026-12-01T04:00:45.386365"
+  "last_updated": "2026-12-01T09:29:01.532627"
 }
