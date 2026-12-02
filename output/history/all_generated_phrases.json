@@ -26956,7 +26956,28 @@
       "transliteration": "Zet geld apart voor noodgevallen",
       "category": "Finance",
       "generated_at": "2026-12-02T05:57:11.206493"
+    },
+    {
+      "english": "Take your time, it’s fine.",
+      "dutch": "Neem je tijd, het is prima.",
+      "transliteration": "Niem je tijd, het is prima.",
+      "category": "Patience",
+      "generated_at": "2026-12-02T11:54:52.993744"
+    },
+    {
+      "english": "Rustig aan, geen haast vandaag.",
+      "dutch": "Rustig aan, geen haast vandaag.",
+      "transliteration": "Roe- stigh aan, geen haast van-daag.",
+      "category": "Patience",
+      "generated_at": "2026-12-02T11:54:52.993759"
+    },
+    {
+      "english": "Laat het bezinken, dan zie je het.",
+      "dutch": "Laat het bezinken, dan zie je het.",
+      "transliteration": "Laat het be-zinken, dan zie je het.",
+      "category": "Patience",
+      "generated_at": "2026-12-02T11:54:52.993762"
     }
   ],
-  "last_updated": "2026-12-02T05:57:11.206495"
+  "last_updated": "2026-12-02T11:54:52.993764"
 }
