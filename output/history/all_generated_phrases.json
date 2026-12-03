@@ -27040,7 +27040,28 @@
       "transliteration": "Rus-tig aan, blijf in ba-lans.",
       "category": "Balance",
       "generated_at": "2026-12-03T16:00:02.720028"
+    },
+    {
+      "english": "I need an interpreter, please—speak slowly.",
+      "dutch": "Ik heb een tolk nodig, alsjeblieft, langzaam.",
+      "transliteration": "Ik heb een tolk nijdig, asjéblieft, laangzaam",
+      "category": "Emergency",
+      "generated_at": "2026-12-03T20:39:29.316958"
+    },
+    {
+      "english": "Is anyone here trained in first aid?",
+      "dutch": "Is hier iemand die eerste hulp kan?",
+      "transliteration": "Is hier iemand die eerste hulp kan",
+      "category": "Emergency",
+      "generated_at": "2026-12-03T20:39:29.316972"
+    },
+    {
+      "english": "Call 112, I’m not sure what happened.",
+      "dutch": "Bel 112, ik weet niet wat er is gebeurd.",
+      "transliteration": "Bel 112, ik weet niet wat er is gebeurd",
+      "category": "Emergency",
+      "generated_at": "2026-12-03T20:39:29.316974"
     }
   ],
-  "last_updated": "2026-12-03T16:00:02.720030"
+  "last_updated": "2026-12-03T20:39:29.316976"
 }
