@@ -26998,7 +26998,28 @@
       "transliteration": "Er zit vandaag wat hoop in me",
       "category": "Feelings",
       "generated_at": "2026-12-02T16:18:45.691004"
+    },
+    {
+      "english": "My dad, jokes keep us smiling.",
+      "dutch": "Mijn papa, grappen houden ons blij.",
+      "transliteration": "Mijn pah-pah, grappen hoe-den ons blij",
+      "category": "Family Terms",
+      "generated_at": "2026-12-03T10:23:52.812884"
+    },
+    {
+      "english": "My mom, hugs solve everything.",
+      "dutch": "Mijn mama, een knuffel lost alles op.",
+      "transliteration": "Mijn mah-mah, een knuf-el lost al-les op",
+      "category": "Family Terms",
+      "generated_at": "2026-12-03T10:23:52.812896"
+    },
+    {
+      "english": "Brother, always ready to help me.",
+      "dutch": "Broer, altijd klaar om mij te helpen.",
+      "transliteration": "Bru-er, al-tijd klaar om mij te hel-pen",
+      "category": "Family Terms",
+      "generated_at": "2026-12-03T10:23:52.812898"
     }
   ],
-  "last_updated": "2026-12-02T16:18:45.691007"
+  "last_updated": "2026-12-03T10:23:52.812900"
 }
