@@ -27082,7 +27082,28 @@
       "transliteration": "Ach-t mi-nu-ten, dan gaan we be-gin-nen",
       "category": "Numbers",
       "generated_at": "2026-12-04T17:17:56.960957"
+    },
+    {
+      "english": "Today we take it easy, relax.",
+      "dutch": "Vandaag doen we rustig aan, lekker relaxen.",
+      "transliteration": "Vandaag doen we ruh-s-tig an, lek-ker re-lak-zen.",
+      "category": "Holidays",
+      "generated_at": "2026-12-04T21:32:32.242238"
+    },
+    {
+      "english": "We rent bikes, and we ride out.",
+      "dutch": "We huren fietsen, en we gaan eropuit.",
+      "transliteration": "We hu-ren fiet-sen, en we gaan er-op-uit.",
+      "category": "Holidays",
+      "generated_at": "2026-12-04T21:32:32.242253"
+    },
+    {
+      "english": "I love strolling through the old streets.",
+      "dutch": "Ik vind het heerlijk om door oude straten te lopen.",
+      "transliteration": "Ik vind het heer-lijk om door ou-de stra-ten te lo-pen.",
+      "category": "Holidays",
+      "generated_at": "2026-12-04T21:32:32.242254"
     }
   ],
-  "last_updated": "2026-12-04T17:17:56.960959"
+  "last_updated": "2026-12-04T21:32:32.242256"
 }
