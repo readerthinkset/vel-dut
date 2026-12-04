@@ -27061,7 +27061,28 @@
       "transliteration": "Bel 112, ik weet niet wat er is gebeurd",
       "category": "Emergency",
       "generated_at": "2026-12-03T20:39:29.316974"
+    },
+    {
+      "english": "Six people, one car, let’s go.",
+      "dutch": "Zes mensen, één auto, we gaan.",
+      "transliteration": "Zès men-sen, één ô-to, we gaan",
+      "category": "Numbers",
+      "generated_at": "2026-12-04T17:17:56.960943"
+    },
+    {
+      "english": "Seven keys, and your door opens.",
+      "dutch": "Zeven sleutels, en je deur gaat open.",
+      "transliteration": "Ze-ven slèh-tels, en je deur gaat o-pèn",
+      "category": "Numbers",
+      "generated_at": "2026-12-04T17:17:56.960955"
+    },
+    {
+      "english": "Eight minutes, then we start.",
+      "dutch": "Acht minuten, dan gaan we beginnen.",
+      "transliteration": "Ach-t mi-nu-ten, dan gaan we be-gin-nen",
+      "category": "Numbers",
+      "generated_at": "2026-12-04T17:17:56.960957"
     }
   ],
-  "last_updated": "2026-12-03T20:39:29.316976"
+  "last_updated": "2026-12-04T17:17:56.960959"
 }
