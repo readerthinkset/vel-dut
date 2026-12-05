@@ -27145,7 +27145,28 @@
       "transliteration": "Laat los en ga verder.",
       "category": "Positive Life",
       "generated_at": "2026-12-05T17:19:52.284310"
+    },
+    {
+      "english": "Hey! What’s up, anything new?",
+      "dutch": "Hey, wat is er nieuw?",
+      "transliteration": "Hej, wat is er nieuw?",
+      "category": "Introductions",
+      "generated_at": "2026-12-05T21:23:30.370687"
+    },
+    {
+      "english": "Good morning, nice to see you.",
+      "dutch": "Goedemorgen, leuk je te zien.",
+      "transliteration": "Goede-mor-gen, leuk je te zien",
+      "category": "Introductions",
+      "generated_at": "2026-12-05T21:23:30.370713"
+    },
+    {
+      "english": "Good evening, are you doing okay?",
+      "dutch": "Goedenavond, gaat het goed met je?",
+      "transliteration": "Goe-den-avond, gaat het goed met je?",
+      "category": "Introductions",
+      "generated_at": "2026-12-05T21:23:30.370714"
     }
   ],
-  "last_updated": "2026-12-05T17:19:52.284311"
+  "last_updated": "2026-12-05T21:23:30.370721"
 }
