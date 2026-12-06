@@ -27166,7 +27166,28 @@
       "transliteration": "Goe-den-avond, gaat het goed met je?",
       "category": "Introductions",
       "generated_at": "2026-12-05T21:23:30.370714"
+    },
+    {
+      "english": "Let’s grab a coffee, take it easy.",
+      "dutch": "Zullen we koffie pakken, rustig aan?",
+      "transliteration": "Zullen we kof-fie pak-ken, rus-tig aan?",
+      "category": "Culture",
+      "generated_at": "2026-12-06T01:50:56.157693"
+    },
+    {
+      "english": "In Dutch, small talk goes a long way.",
+      "dutch": "Met wat kleine praatjes kom je ver.",
+      "transliteration": "Met wat klei-ne praat-jes kom je ver.",
+      "category": "Culture",
+      "generated_at": "2026-12-06T01:50:56.157707"
+    },
+    {
+      "english": "On Sundays, the city slows down.",
+      "dutch": "Op zondag wordt het ineens stiller.",
+      "transliteration": "Op zon-dag word het ei-ens stil-ler.",
+      "category": "Culture",
+      "generated_at": "2026-12-06T01:50:56.157709"
     }
   ],
-  "last_updated": "2026-12-05T21:23:30.370721"
+  "last_updated": "2026-12-06T01:50:56.157711"
 }
