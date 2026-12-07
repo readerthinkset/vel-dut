@@ -27229,7 +27229,28 @@
       "transliteration": "Wil-de bloe-men ste-ken er-al op.",
       "category": "Nature",
       "generated_at": "2026-12-06T21:24:43.705867"
+    },
+    {
+      "english": "Your password is wrong, try again.",
+      "dutch": "Je wachtwoord klopt niet, probeer opnieuw.",
+      "transliteration": "Yuh wachtwoord klopt niet, pro-bear op-nieuw",
+      "category": "Technology",
+      "generated_at": "2026-12-07T01:58:32.392097"
+    },
+    {
+      "english": "That app is acting weird again.",
+      "dutch": "Die app doet weer raar.",
+      "transliteration": "Die app doet weer raar",
+      "category": "Technology",
+      "generated_at": "2026-12-07T01:58:32.392113"
+    },
+    {
+      "english": "I can't get online right now.",
+      "dutch": "Ik kom nu niet online.",
+      "transliteration": "Ik kom now niet on-layn",
+      "category": "Technology",
+      "generated_at": "2026-12-07T01:58:32.392114"
     }
   ],
-  "last_updated": "2026-12-06T21:24:43.705869"
+  "last_updated": "2026-12-07T01:58:32.392115"
 }
