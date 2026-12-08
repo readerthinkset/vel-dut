@@ -27313,7 +27313,28 @@
       "transliteration": "Geef t niet, het is he-le-maal goed.",
       "category": "Basic Phrases",
       "generated_at": "2026-12-08T06:49:30.007365"
+    },
+    {
+      "english": "Say it, I’ll get you",
+      "dutch": "Zeg het maar, ik snap je",
+      "transliteration": "Zɛt ət ma(r), ik snap je",
+      "category": "Purpose",
+      "generated_at": "2026-12-08T20:38:39.852935"
+    },
+    {
+      "english": "Don’t worry, we’ll figure it out",
+      "dutch": "Geeft niet, we komen eruit",
+      "transliteration": "ˈxɛft nɛt, we ˈkɔmən əit",
+      "category": "Purpose",
+      "generated_at": "2026-12-08T20:38:39.852950"
+    },
+    {
+      "english": "I’m learning, be patient with me",
+      "dutch": "Ik leer, heb geduld met me",
+      "transliteration": "Ik lɛər, hɛb ɣəˈduld mɛt mɛ",
+      "category": "Purpose",
+      "generated_at": "2026-12-08T20:38:39.852951"
     }
   ],
-  "last_updated": "2026-12-08T06:49:30.007367"
+  "last_updated": "2026-12-08T20:38:39.852953"
 }
