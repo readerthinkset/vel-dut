@@ -27292,7 +27292,28 @@
       "transliteration": "Waar ben je mee bezig",
       "category": "Small Talk",
       "generated_at": "2026-12-08T03:05:37.022902"
+    },
+    {
+      "english": "Hi! How are you doing today?",
+      "dutch": "Hoi! Hoe gaat het vandaag?",
+      "transliteration": "Hoi! Hoe gaat het vaandaag?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-08T06:49:30.007349"
+    },
+    {
+      "english": "Sorry, could you repeat that once?",
+      "dutch": "Sorry, kun je het nog eens zeggen?",
+      "transliteration": "Sorry, kun je het nog eens zeggen?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-08T06:49:30.007363"
+    },
+    {
+      "english": "No worries, it’s totally okay.",
+      "dutch": "Geeft niet, het is helemaal goed.",
+      "transliteration": "Geef t niet, het is he-le-maal goed.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-08T06:49:30.007365"
     }
   ],
-  "last_updated": "2026-12-08T03:05:37.022906"
+  "last_updated": "2026-12-08T06:49:30.007367"
 }
