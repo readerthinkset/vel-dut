@@ -27334,7 +27334,28 @@
       "transliteration": "Ik lɛər, hɛb ɣəˈduld mɛt mɛ",
       "category": "Purpose",
       "generated_at": "2026-12-08T20:38:39.852951"
+    },
+    {
+      "english": "Nice work, that was super smooth.",
+      "dutch": "Net gedaan, dat ging echt soepel.",
+      "transliteration": "Net ge-daan, dat ging echt so-e-peel",
+      "category": "Compliments",
+      "generated_at": "2026-12-09T00:13:21.505708"
+    },
+    {
+      "english": "You’re doing better every single day.",
+      "dutch": "Je gaat echt elke dag vooruit.",
+      "transliteration": "Je gaat echt el-ke dag voor-uit",
+      "category": "Compliments",
+      "generated_at": "2026-12-09T00:13:21.505721"
+    },
+    {
+      "english": "That was really helpful, thanks!",
+      "dutch": "Dat hielp echt goed, dank je!",
+      "transliteration": "Dat hielp echt goed, dank je",
+      "category": "Compliments",
+      "generated_at": "2026-12-09T00:13:21.505723"
     }
   ],
-  "last_updated": "2026-12-08T20:38:39.852953"
+  "last_updated": "2026-12-09T00:13:21.505725"
 }
