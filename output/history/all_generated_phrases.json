@@ -27355,7 +27355,28 @@
       "transliteration": "Dat hielp echt goed, dank je",
       "category": "Compliments",
       "generated_at": "2026-12-09T00:13:21.505723"
+    },
+    {
+      "english": "Joy hits me, out of nowhere.",
+      "dutch": "Blijdschap komt ineens, uit het niets.",
+      "transliteration": "Blijd-schap komt in-eens, uit het niets",
+      "category": "Joy",
+      "generated_at": "2026-12-09T04:57:36.098162"
+    },
+    {
+      "english": "I can breathe again, it feels easy.",
+      "dutch": "Ik kan weer ademhalen, het voelt licht.",
+      "transliteration": "Ik kan weer a-dem-ha-len, het voelt licht",
+      "category": "Joy",
+      "generated_at": "2026-12-09T04:57:36.098173"
+    },
+    {
+      "english": "Today feels lighter, like nothing weighs me.",
+      "dutch": "Vandaag voelt lichter, alsof niets drukt.",
+      "transliteration": "Van-daag voelt lich-ter, alsof niets drukt",
+      "category": "Joy",
+      "generated_at": "2026-12-09T04:57:36.098175"
     }
   ],
-  "last_updated": "2026-12-09T00:13:21.505725"
+  "last_updated": "2026-12-09T04:57:36.098177"
 }
