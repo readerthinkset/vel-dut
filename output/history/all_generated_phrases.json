@@ -27397,7 +27397,28 @@
       "transliteration": "Als jij lacht, voelt alles lichter.",
       "category": "Love",
       "generated_at": "2026-12-09T23:34:10.561740"
+    },
+    {
+      "english": "Alright, we gaan weer verder.",
+      "dutch": "Oké, we gaan weer verder.",
+      "transliteration": "O-ke, we gaan veur-der.",
+      "category": "Work",
+      "generated_at": "2026-12-10T04:22:29.188590"
+    },
+    {
+      "english": "First check the documents, please.",
+      "dutch": "Check eerst de documenten, alsjeblieft.",
+      "transliteration": "Chèk eerst de do-ku-men-ten, al-sje-blieft.",
+      "category": "Work",
+      "generated_at": "2026-12-10T04:22:29.188603"
+    },
+    {
+      "english": "Send me the newest version, please.",
+      "dutch": "Stuur me de nieuwste versie, alsjeblieft.",
+      "transliteration": "Stuur me de nieuw-ste ver-sie, al-sje-blieft.",
+      "category": "Work",
+      "generated_at": "2026-12-10T04:22:29.188605"
     }
   ],
-  "last_updated": "2026-12-09T23:34:10.561741"
+  "last_updated": "2026-12-10T04:22:29.188607"
 }
