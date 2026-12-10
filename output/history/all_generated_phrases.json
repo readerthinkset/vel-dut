@@ -27418,7 +27418,28 @@
       "transliteration": "Stuur me de nieuw-ste ver-sie, al-sje-blieft.",
       "category": "Work",
       "generated_at": "2026-12-10T04:22:29.188605"
+    },
+    {
+      "english": "I’d like a table for two, please.",
+      "dutch": "Ik wil graag een tafel voor twee.",
+      "transliteration": "Ik wil graahf een tafell voor twee",
+      "category": "Restaurant",
+      "generated_at": "2026-12-10T08:57:13.904052"
+    },
+    {
+      "english": "We’re celebrating tonight, any nice table?",
+      "dutch": "We vieren iets, hebben jullie een leuke plek?",
+      "transliteration": "We vieren et, hebbuh jullie een leuke plek",
+      "category": "Restaurant",
+      "generated_at": "2026-12-10T08:57:13.904065"
+    },
+    {
+      "english": "Can we get the menu, please?",
+      "dutch": "Mag ik even de menukaart zien?",
+      "transliteration": "Mag ik eevan de menu-kaart z ien",
+      "category": "Restaurant",
+      "generated_at": "2026-12-10T08:57:13.904067"
     }
   ],
-  "last_updated": "2026-12-10T04:22:29.188607"
+  "last_updated": "2026-12-10T08:57:13.904069"
 }
