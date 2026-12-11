@@ -27439,7 +27439,28 @@
       "transliteration": "Mag ik eevan de menu-kaart z ien",
       "category": "Restaurant",
       "generated_at": "2026-12-10T08:57:13.904067"
+    },
+    {
+      "english": "Go straight until the traffic light.",
+      "dutch": "Ga rechtdoor tot het verkeerslicht.",
+      "transliteration": "Ga rechtdoor tot het verkeerslicht",
+      "category": "Directions",
+      "generated_at": "2026-12-11T01:42:13.022249"
+    },
+    {
+      "english": "Turn left, when you see the bakery.",
+      "dutch": "Sla linksaf, als je de bakker ziet.",
+      "transliteration": "Sla linksaf als je de bakker ziet",
+      "category": "Directions",
+      "generated_at": "2026-12-11T01:42:13.022262"
+    },
+    {
+      "english": "Take the road beside the pharmacy.",
+      "dutch": "Neem de weg naast de apotheek.",
+      "transliteration": "Neem de weg naast de apotheek",
+      "category": "Directions",
+      "generated_at": "2026-12-11T01:42:13.022264"
     }
   ],
-  "last_updated": "2026-12-10T08:57:13.904069"
+  "last_updated": "2026-12-11T01:42:13.022265"
 }
