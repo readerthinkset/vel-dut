@@ -27607,7 +27607,28 @@
       "transliteration": "Ik heb mijn zus ge-beld, ze nam niet op.",
       "category": "Family",
       "generated_at": "2026-12-13T05:19:01.798782"
+    },
+    {
+      "english": "A fast sparrow darts between rooftops.",
+      "dutch": "Een snelle mus schiet tussen de daken.",
+      "transliteration": "Een snelle mus sjecht tussen de daken.",
+      "category": "Animals",
+      "generated_at": "2026-12-13T08:49:02.021928"
+    },
+    {
+      "english": "The small dog trots after its ball.",
+      "dutch": "Die kleine hond sjokt achter zijn bal aan.",
+      "transliteration": "D ie kLeine hond sjokt achter zayn bal aan.",
+      "category": "Animals",
+      "generated_at": "2026-12-13T08:49:02.021944"
+    },
+    {
+      "english": "A cat rubs against my leg, gently.",
+      "dutch": "Een kat wrijft zachtjes langs mijn been.",
+      "transliteration": "Een kat wrift zachtjes langs mijn been.",
+      "category": "Animals",
+      "generated_at": "2026-12-13T08:49:02.021945"
     }
   ],
-  "last_updated": "2026-12-13T05:19:01.798784"
+  "last_updated": "2026-12-13T08:49:02.021947"
 }
