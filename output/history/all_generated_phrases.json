@@ -27586,7 +27586,28 @@
       "transliteration": "Spring erin, wacht niet op perfect.",
       "category": "Courage",
       "generated_at": "2026-12-13T00:17:33.419850"
+    },
+    {
+      "english": "How are your parents doing these days?",
+      "dutch": "Hoe gaat het met je ouders?",
+      "transliteration": "Hoe gaat het met je o-uw-ders?",
+      "category": "Family",
+      "generated_at": "2026-12-13T05:19:01.798769"
+    },
+    {
+      "english": "We’re having dinner with the family tonight.",
+      "dutch": "We eten vanavond met de familie.",
+      "transliteration": "We e-ten van-avond met de fa-mi-lie.",
+      "category": "Family",
+      "generated_at": "2026-12-13T05:19:01.798780"
+    },
+    {
+      "english": "I called my sister, she didn’t answer.",
+      "dutch": "Ik heb mijn zus gebeld, ze nam niet op.",
+      "transliteration": "Ik heb mijn zus ge-beld, ze nam niet op.",
+      "category": "Family",
+      "generated_at": "2026-12-13T05:19:01.798782"
     }
   ],
-  "last_updated": "2026-12-13T00:17:33.419852"
+  "last_updated": "2026-12-13T05:19:01.798784"
 }
