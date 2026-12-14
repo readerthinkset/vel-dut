@@ -27649,7 +27649,28 @@
       "transliteration": "Kijk, dat klinkt ech-t na-tu-ral",
       "category": "Growth",
       "generated_at": "2026-12-13T23:56:09.898334"
+    },
+    {
+      "english": "Sorry, I’m late, traffic was awful.",
+      "dutch": "Sorry, ik ben te laat, het was druk.",
+      "transliteration": "So-ri, ik ben te laat, het was druk.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-14T04:30:31.359362"
+    },
+    {
+      "english": "Sorry, I didn’t mean to bother you.",
+      "dutch": "Sorry, ik wilde je niet storen.",
+      "transliteration": "So-ri, ik wil-de je niet sto-ren.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-14T04:30:31.359376"
+    },
+    {
+      "english": "Sorry, I forgot we had plans.",
+      "dutch": "Sorry, ik was je afspraak vergeten.",
+      "transliteration": "So-ri, ik was je af-spraak ver-get-en.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-14T04:30:31.359378"
     }
   ],
-  "last_updated": "2026-12-13T23:56:09.898336"
+  "last_updated": "2026-12-14T04:30:31.359379"
 }
