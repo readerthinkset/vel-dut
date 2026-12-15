@@ -27691,7 +27691,28 @@
       "transliteration": "Ook kleine woorden zijn echte vooruitgang.",
       "category": "Motivation",
       "generated_at": "2026-12-14T09:03:22.832800"
+    },
+    {
+      "english": "It’s cloudy, so it feels cooler.",
+      "dutch": "Het is bewolkt, dus het voelt koeler.",
+      "transliteration": "Het is bewolkt, dus het voelt koe-ler.",
+      "category": "Weather",
+      "generated_at": "2026-12-15T05:22:34.883887"
+    },
+    {
+      "english": "The sun is out, finally.",
+      "dutch": "De zon is er eindelijk weer.",
+      "transliteration": "De zon is er ein-de-lijk weer.",
+      "category": "Weather",
+      "generated_at": "2026-12-15T05:22:34.883900"
+    },
+    {
+      "english": "A light breeze just picked up.",
+      "dutch": "Er komt net een zacht windje op.",
+      "transliteration": "Er komt net een zacht wind-je op.",
+      "category": "Weather",
+      "generated_at": "2026-12-15T05:22:34.883901"
     }
   ],
-  "last_updated": "2026-12-14T09:03:22.832802"
+  "last_updated": "2026-12-15T05:22:34.883902"
 }
