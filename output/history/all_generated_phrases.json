@@ -27712,7 +27712,28 @@
       "transliteration": "Er komt net een zacht wind-je op.",
       "category": "Weather",
       "generated_at": "2026-12-15T05:22:34.883901"
+    },
+    {
+      "english": "I’m happy for you.",
+      "dutch": "Fijn voor je.",
+      "transliteration": "Fijn voor je",
+      "category": "Emotions",
+      "generated_at": "2026-12-15T10:55:48.562114"
+    },
+    {
+      "english": "I’m really proud of you.",
+      "dutch": "Ik ben echt trots op je.",
+      "transliteration": "Ik ben echt trots op je",
+      "category": "Emotions",
+      "generated_at": "2026-12-15T10:55:48.562126"
+    },
+    {
+      "english": "I feel nervous right now.",
+      "dutch": "Ik ben nu een beetje zenuwachtig.",
+      "transliteration": "Ik ben nu een beetje zenuwachtig",
+      "category": "Emotions",
+      "generated_at": "2026-12-15T10:55:48.562128"
     }
   ],
-  "last_updated": "2026-12-15T05:22:34.883902"
+  "last_updated": "2026-12-15T10:55:48.562130"
 }
