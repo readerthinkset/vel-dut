@@ -27733,7 +27733,28 @@
       "transliteration": "Ik ben nu een beetje zenuwachtig",
       "category": "Emotions",
       "generated_at": "2026-12-15T10:55:48.562128"
+    },
+    {
+      "english": "I’m a bit restless, for no reason.",
+      "dutch": "Ik ben een beetje onrustig, zonder reden.",
+      "transliteration": "Ik ben een beetje onrustig, zónder reden",
+      "category": "Feelings",
+      "generated_at": "2026-12-15T15:02:11.823002"
+    },
+    {
+      "english": "I feel nervous, but I’m pushing through.",
+      "dutch": "Ik ben een beetje gespannen, maar ik ga door.",
+      "transliteration": "Ik ben een beetje gespannen, maar ik ga door",
+      "category": "Feelings",
+      "generated_at": "2026-12-15T15:02:11.823017"
+    },
+    {
+      "english": "Right now, I feel relaxed and warm.",
+      "dutch": "Nu voel ik me relaxed en warm.",
+      "transliteration": "Nu voel ik me relaxed en warm",
+      "category": "Feelings",
+      "generated_at": "2026-12-15T15:02:11.823018"
     }
   ],
-  "last_updated": "2026-12-15T10:55:48.562130"
+  "last_updated": "2026-12-15T15:02:11.823020"
 }
