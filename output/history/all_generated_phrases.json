@@ -27817,7 +27817,28 @@
       "transliteration": "Laat je schou-ders zak-ken, dat helpt.",
       "category": "Health",
       "generated_at": "2026-12-16T09:16:50.922443"
+    },
+    {
+      "english": "Hi, how’s your day going?",
+      "dutch": "Hoi, hoe gaat je dag?",
+      "transliteration": "Hoi, hoe gaat je dag?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-16T19:01:50.570989"
+    },
+    {
+      "english": "What do you think of the weather?",
+      "dutch": "Wat vind je van het weer?",
+      "transliteration": "Wat vind je van het weer?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-16T19:01:50.571002"
+    },
+    {
+      "english": "Did you do anything fun today?",
+      "dutch": "Heb je vandaag nog iets leuks gedaan?",
+      "transliteration": "Heb je vandaag nog iets leuks gedaan?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-16T19:01:50.571004"
     }
   ],
-  "last_updated": "2026-12-16T09:16:50.922445"
+  "last_updated": "2026-12-16T19:01:50.571006"
 }
