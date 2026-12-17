@@ -27859,7 +27859,28 @@
       "transliteration": "Ik snap het niet, kun je uitleggen?",
       "category": "Basic Phrases",
       "generated_at": "2026-12-16T21:51:48.537973"
+    },
+    {
+      "english": "I’ll have a flat white, please.",
+      "dutch": "Mag ik een flat white, alsjeblieft?",
+      "transliteration": "Mag ik een flat waajt, alsjeblieft?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-17T01:30:28.105823"
+    },
+    {
+      "english": "Could I get a small espresso to go?",
+      "dutch": "Kan ik een kleine espresso mee, graag?",
+      "transliteration": "Kan ik een klei-ne es-press-o mee, graag?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-17T01:30:28.105840"
+    },
+    {
+      "english": "I’d like a cappuccino, here please.",
+      "dutch": "Ik wil graag een cappuccino hier.",
+      "transliteration": "Ik wil graag een cap-puc-ci-no hier.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-17T01:30:28.105842"
     }
   ],
-  "last_updated": "2026-12-16T21:51:48.537975"
+  "last_updated": "2026-12-17T01:30:28.105844"
 }
