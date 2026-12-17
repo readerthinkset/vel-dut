@@ -27880,7 +27880,28 @@
       "transliteration": "Ik wil graag een cap-puc-ci-no hier.",
       "category": "Coffee Shop",
       "generated_at": "2026-12-17T01:30:28.105842"
+    },
+    {
+      "english": "Nice to see you again, what’s new?",
+      "dutch": "Leuk je weer te zien, wat is er nieuw?",
+      "transliteration": "Leuk je weer te zien, wat is er nieuw?",
+      "category": "Introductions",
+      "generated_at": "2026-12-17T15:13:39.124696"
+    },
+    {
+      "english": "Hey there, did you have a good day?",
+      "dutch": "Hee, heb je een fijne dag gehad?",
+      "transliteration": "Hee, heb je een fijne dag gehad?",
+      "category": "Introductions",
+      "generated_at": "2026-12-17T15:13:39.124713"
+    },
+    {
+      "english": "Are you up for a quick chat?",
+      "dutch": "Zal ik je even spreken?",
+      "transliteration": "Zal ik je even spreken?",
+      "category": "Introductions",
+      "generated_at": "2026-12-17T15:13:39.124716"
     }
   ],
-  "last_updated": "2026-12-17T01:30:28.105844"
+  "last_updated": "2026-12-17T15:13:39.124718"
 }
