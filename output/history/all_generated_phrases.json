@@ -28006,7 +28006,28 @@
       "transliteration": "Leuk, dat klinkt meteen natuurlijk.",
       "category": "Compliments",
       "generated_at": "2026-12-18T23:48:18.506605"
+    },
+    {
+      "english": "Walk to the city center, please.",
+      "dutch": "Loop naar het centrum, alsjeblieft.",
+      "transliteration": "Loop naar het sentrum, alstublieft",
+      "category": "Directions",
+      "generated_at": "2026-12-19T14:22:48.583171"
+    },
+    {
+      "english": "Go straight ahead, not too fast.",
+      "dutch": "Ga rechtdoor, niet te snel.",
+      "transliteration": "Ga rechtdoor, niet te snel",
+      "category": "Directions",
+      "generated_at": "2026-12-19T14:22:48.583184"
+    },
+    {
+      "english": "Turn left at the traffic lights.",
+      "dutch": "Sla linksaf bij het stoplicht.",
+      "transliteration": "Sla linksaf bij het stoplicht",
+      "category": "Directions",
+      "generated_at": "2026-12-19T14:22:48.583185"
     }
   ],
-  "last_updated": "2026-12-18T23:48:18.506606"
+  "last_updated": "2026-12-19T14:22:48.583187"
 }
