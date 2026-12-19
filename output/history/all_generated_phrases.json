@@ -28048,7 +28048,28 @@
       "transliteration": "Ik zet dit meteen voor je klaar",
       "category": "Work",
       "generated_at": "2026-12-19T17:44:58.939449"
+    },
+    {
+      "english": "Nice, say it once more, please.",
+      "dutch": "Kijk, zeg het nog eens, alsjeblieft.",
+      "transliteration": "Kijk, zeg het nog eens, alsjeblieft.",
+      "category": "Success",
+      "generated_at": "2026-12-19T23:15:36.836794"
+    },
+    {
+      "english": "Good job, you're getting the hang of it.",
+      "dutch": "Goed bezig, je begint het door te krijgen.",
+      "transliteration": "Goed bezig, je begint het door te krijgen.",
+      "category": "Success",
+      "generated_at": "2026-12-19T23:15:36.836806"
+    },
+    {
+      "english": "Keep going, you're doing great today.",
+      "dutch": "Ga zo door, het gaat je goed af vandaag.",
+      "transliteration": "Ga zo door, het gaat je goed af vandaag.",
+      "category": "Success",
+      "generated_at": "2026-12-19T23:15:36.836808"
     }
   ],
-  "last_updated": "2026-12-19T17:44:58.939450"
+  "last_updated": "2026-12-19T23:15:36.836810"
 }
