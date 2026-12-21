@@ -28132,7 +28132,28 @@
       "transliteration": "Fijn dat we el-kaar heb-ben gevon-den",
       "category": "Relationships",
       "generated_at": "2026-12-20T23:45:09.982151"
+    },
+    {
+      "english": "Hi, leuk je weer te zien.",
+      "dutch": "Hoi, leuk dat ik je weer zie.",
+      "transliteration": "Hoi, leuk dat ik je weer zie",
+      "category": "Greetings",
+      "generated_at": "2026-12-21T18:00:13.321258"
+    },
+    {
+      "english": "Goed dat je er bent.",
+      "dutch": "Fijn dat je er bent.",
+      "transliteration": "Fijn dat je er bent",
+      "category": "Greetings",
+      "generated_at": "2026-12-21T18:00:13.321270"
+    },
+    {
+      "english": "Ha, wat gezellig, kom binnen!",
+      "dutch": "Ha, wat gezellig, kom binnen!",
+      "transliteration": "Ha, wat gezellig, kom binnen",
+      "category": "Greetings",
+      "generated_at": "2026-12-21T18:00:13.321272"
     }
   ],
-  "last_updated": "2026-12-20T23:45:09.982153"
+  "last_updated": "2026-12-21T18:00:13.321274"
 }
