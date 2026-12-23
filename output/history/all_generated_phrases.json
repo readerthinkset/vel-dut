@@ -28258,7 +28258,28 @@
       "transliteration": "Een korte wandeling maakt me blij",
       "category": "Happiness",
       "generated_at": "2026-12-23T15:53:44.126039"
+    },
+    {
+      "english": "Can I borrow a pen, please?",
+      "dutch": "Mag ik een pen lenen, alsjeblieft?",
+      "transliteration": "Mag ik een pen len-en, alsjeblieft?",
+      "category": "School",
+      "generated_at": "2026-12-23T19:40:19.468852"
+    },
+    {
+      "english": "Where do we hand in homework?",
+      "dutch": "Waar leveren we het huiswerk in?",
+      "transliteration": "Waar leve-ren we het huiswerk in?",
+      "category": "School",
+      "generated_at": "2026-12-23T19:40:19.468863"
+    },
+    {
+      "english": "Do we have a quiz today?",
+      "dutch": "Hebben we vandaag een toets?",
+      "transliteration": "Hebben we vandaag een toets?",
+      "category": "School",
+      "generated_at": "2026-12-23T19:40:19.468865"
     }
   ],
-  "last_updated": "2026-12-23T15:53:44.126041"
+  "last_updated": "2026-12-23T19:40:19.468867"
 }
