@@ -28300,7 +28300,28 @@
       "transliteration": "Ik hou van hoe jij naar mij kijkt",
       "category": "Love",
       "generated_at": "2026-12-24T00:34:13.182940"
+    },
+    {
+      "english": "What sizes do you have in stock?",
+      "dutch": "Welke maten hebben jullie op voorraad?",
+      "transliteration": "Welke ma-ten hebben jullie op vooraad?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T15:47:50.680171"
+    },
+    {
+      "english": "Do you have it in a smaller size?",
+      "dutch": "Hebben jullie het ook in een kleinere maat?",
+      "transliteration": "Hebben jullie het ook in een klei-nere maat?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T15:47:50.680187"
+    },
+    {
+      "english": "Can I try it on here, please?",
+      "dutch": "Kan ik het hier passen, alsjeblieft?",
+      "transliteration": "Kan ik het hier pas-sen, als-je-blieft?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T15:47:50.680189"
     }
   ],
-  "last_updated": "2026-12-24T00:34:13.182941"
+  "last_updated": "2026-12-24T15:47:50.680190"
 }
