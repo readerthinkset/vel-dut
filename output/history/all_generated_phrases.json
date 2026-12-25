@@ -28363,7 +28363,28 @@
       "transliteration": "Kleine keuzen, later veel winst",
       "category": "Finance",
       "generated_at": "2026-12-25T00:27:42.577629"
+    },
+    {
+      "english": "Sinterklaas arrives, the mood is excited.",
+      "dutch": "Sinterklaas komt aan, iedereen kijkt uit.",
+      "transliteration": "Sin-teer-klas komt aan, ie-de-reen kijkt uit",
+      "category": "Culture",
+      "generated_at": "2026-12-25T15:51:20.205942"
+    },
+    {
+      "english": "We make pancakes, golden and fresh.",
+      "dutch": "We bakken pannenkoeken, lekker en vers.",
+      "transliteration": "We bak-ken pan-ne-koe-ken, lek-kər en vers",
+      "category": "Culture",
+      "generated_at": "2026-12-25T15:51:20.205959"
+    },
+    {
+      "english": "At the bakery, the smell draws you in.",
+      "dutch": "Bij de bakker trekt de geur je aan.",
+      "transliteration": "Bij de bak-ker trekt de geur je aan",
+      "category": "Culture",
+      "generated_at": "2026-12-25T15:51:20.205961"
     }
   ],
-  "last_updated": "2026-12-25T00:27:42.577631"
+  "last_updated": "2026-12-25T15:51:20.205964"
 }
