@@ -1,6 +1,5 @@
 {
   "deck": [
-    "bamboo",
     "mushroom",
     "sunflower",
     "orchard",
@@ -21,7 +20,6 @@
     "jungle"
   ],
   "recent": [
-    "nightglow",
     "rainbow",
     "sakura",
     "lake",
@@ -30,7 +28,8 @@
     "autumn",
     "lavender",
     "savanna",
-    "lavender"
+    "lavender",
+    "bamboo"
   ],
-  "updated": "2026-12-26T15:00:04.690834"
+  "updated": "2026-12-26T18:14:46.596745"
 }
