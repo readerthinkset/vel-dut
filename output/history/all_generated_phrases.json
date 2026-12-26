@@ -28426,7 +28426,28 @@
       "transliteration": "Duw niet, het komt vanzelf.",
       "category": "Patience",
       "generated_at": "2026-12-26T00:21:22.073726"
+    },
+    {
+      "english": "Excuse me, where is the tram entrance?",
+      "dutch": "Pardon, waar is de tram-ingang?",
+      "transliteration": "Par-don, waar is de trám-in-gang?",
+      "category": "Travel",
+      "generated_at": "2026-12-26T15:00:14.124135"
+    },
+    {
+      "english": "Can I get a coffee to go?",
+      "dutch": "Mag ik een koffie, om mee te nemen?",
+      "transliteration": "Mag ik een koff-ie, om mee te ne-men?",
+      "category": "Travel",
+      "generated_at": "2026-12-26T15:00:14.124151"
+    },
+    {
+      "english": "Do you take card here?",
+      "dutch": "Betaal je hier met pin?",
+      "transliteration": "Be-taal je hier met pin?",
+      "category": "Travel",
+      "generated_at": "2026-12-26T15:00:14.124153"
     }
   ],
-  "last_updated": "2026-12-26T00:21:22.073728"
+  "last_updated": "2026-12-26T15:00:14.124156"
 }
