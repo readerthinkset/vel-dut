@@ -28468,7 +28468,28 @@
       "transliteration": "Dat is fijn, ik waardeer je",
       "category": "Kindness",
       "generated_at": "2026-12-26T18:14:52.738914"
+    },
+    {
+      "english": "Rain is coming, I can feel it.",
+      "dutch": "Er komt regen aan, dat voel ik.",
+      "transliteration": "Er komt rayn aan, dat voel ik.",
+      "category": "Weather",
+      "generated_at": "2026-12-26T23:51:23.966563"
+    },
+    {
+      "english": "The rain eases up a bit.",
+      "dutch": "De regen wordt wat zachter.",
+      "transliteration": "De rayn wordt wat zachter.",
+      "category": "Weather",
+      "generated_at": "2026-12-26T23:51:23.966576"
+    },
+    {
+      "english": "It’s getting windy, hold your hat.",
+      "dutch": "Het wordt flink winderig, houd je pet.",
+      "transliteration": "Het wordt flink winderig, houd je pet.",
+      "category": "Weather",
+      "generated_at": "2026-12-26T23:51:23.966578"
     }
   ],
-  "last_updated": "2026-12-26T18:14:52.738915"
+  "last_updated": "2026-12-26T23:51:23.966580"
 }
