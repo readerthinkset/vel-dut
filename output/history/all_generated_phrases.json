@@ -28489,7 +28489,28 @@
       "transliteration": "Het wordt flink winderig, houd je pet.",
       "category": "Weather",
       "generated_at": "2026-12-26T23:51:23.966578"
+    },
+    {
+      "english": "Say it, even if you’re unsure.",
+      "dutch": "Zeg het, ook al twijfel je.",
+      "transliteration": "Zeg het, ook al twi-fel je.",
+      "category": "Courage",
+      "generated_at": "2026-12-27T15:29:20.153422"
+    },
+    {
+      "english": "Go on, try another word.",
+      "dutch": "Ga door, probeer een ander woord.",
+      "transliteration": "Ga door, pro-beer een an-der woord.",
+      "category": "Courage",
+      "generated_at": "2026-12-27T15:29:20.153433"
+    },
+    {
+      "english": "Keep talking, don’t overthink it.",
+      "dutch": "Blijf praten, denk niet te veel.",
+      "transliteration": "Blijf pra-ten, denk niet te veel.",
+      "category": "Courage",
+      "generated_at": "2026-12-27T15:29:20.153435"
     }
   ],
-  "last_updated": "2026-12-26T23:51:23.966580"
+  "last_updated": "2026-12-27T15:29:20.153437"
 }
