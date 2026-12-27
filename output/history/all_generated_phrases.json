@@ -28510,7 +28510,28 @@
       "transliteration": "Blijf pra-ten, denk niet te veel.",
       "category": "Courage",
       "generated_at": "2026-12-27T15:29:20.153435"
+    },
+    {
+      "english": "A robin hops, then sings loudly.",
+      "dutch": "Een roodborstje hopt, en zingt luid.",
+      "transliteration": "Uh ROOD-borst-je hopt, en ZINGT luid",
+      "category": "Animals",
+      "generated_at": "2026-12-27T18:32:14.617563"
+    },
+    {
+      "english": "A fox stares, then vanishes into bushes.",
+      "dutch": "Een vos kijkt toe, en verdwijnt in struiken.",
+      "transliteration": "Een VOS kijkt toe, en verdwijnt in STRui-ken",
+      "category": "Animals",
+      "generated_at": "2026-12-27T18:32:14.617578"
+    },
+    {
+      "english": "A hedgehog curls up, safe and warm.",
+      "dutch": "Een egel rolt op, lekker veilig en warm.",
+      "transliteration": "Een Egel rolt op, lek-ker VEi-lig en warm",
+      "category": "Animals",
+      "generated_at": "2026-12-27T18:32:14.617579"
     }
   ],
-  "last_updated": "2026-12-27T15:29:20.153437"
+  "last_updated": "2026-12-27T18:32:14.617581"
 }
