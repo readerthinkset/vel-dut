@@ -28531,7 +28531,28 @@
       "transliteration": "Een Egel rolt op, lek-ker VEi-lig en warm",
       "category": "Animals",
       "generated_at": "2026-12-27T18:32:14.617579"
+    },
+    {
+      "english": "Ik heb een idee, hoor eens even.",
+      "dutch": "Ik heb een idee, hoor eens even.",
+      "transliteration": "Ik heb een I-dee, hoor eens eiven",
+      "category": "Numbers",
+      "generated_at": "2026-12-28T00:06:20.554995"
+    },
+    {
+      "english": "Twee handen helpen, het lukt sneller.",
+      "dutch": "Twee handen helpen, dan gaat het sneller.",
+      "transliteration": "Twee han-den hel-pen, dan gaat het snel-ler",
+      "category": "Numbers",
+      "generated_at": "2026-12-28T00:06:20.555005"
+    },
+    {
+      "english": "Drie keer proberen, niet opgeven.",
+      "dutch": "Drie keer proberen, niet opgeven.",
+      "transliteration": "Drie keer pro-be-ren, niet op-ge-ven",
+      "category": "Numbers",
+      "generated_at": "2026-12-28T00:06:20.555007"
     }
   ],
-  "last_updated": "2026-12-27T18:32:14.617581"
+  "last_updated": "2026-12-28T00:06:20.555010"
 }
