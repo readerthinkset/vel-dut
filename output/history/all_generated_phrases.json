@@ -28552,7 +28552,28 @@
       "transliteration": "Drie keer pro-be-ren, niet op-ge-ven",
       "category": "Numbers",
       "generated_at": "2026-12-28T00:06:20.555007"
+    },
+    {
+      "english": "Hey, what are you working on?",
+      "dutch": "Hey, waar ben je mee bezig?",
+      "transliteration": "Hej, waar ben je mee bezig?",
+      "category": "Introductions",
+      "generated_at": "2026-12-28T19:15:59.165516"
+    },
+    {
+      "english": "Hi there, how was your day?",
+      "dutch": "Hoi, hoe was je dag?",
+      "transliteration": "Hoj, hoe was je dag?",
+      "category": "Introductions",
+      "generated_at": "2026-12-28T19:15:59.165530"
+    },
+    {
+      "english": "Good to see you, everything alright?",
+      "dutch": "Fijn je te zien, gaat alles goed?",
+      "transliteration": "Fijn je te zien, gaat alles goed?",
+      "category": "Introductions",
+      "generated_at": "2026-12-28T19:15:59.165532"
     }
   ],
-  "last_updated": "2026-12-28T00:06:20.555010"
+  "last_updated": "2026-12-28T19:15:59.165534"
 }
