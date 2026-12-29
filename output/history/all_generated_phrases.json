@@ -28615,7 +28615,28 @@
       "transliteration": "Laat maar, ik ben ver-der ge-gaan.",
       "category": "Forgiveness",
       "generated_at": "2026-12-29T03:06:42.975836"
+    },
+    {
+      "english": "My toast is nicely buttered, thanks.",
+      "dutch": "Mijn toast is lekker gesmeerd, hoor.",
+      "transliteration": "Mijn tost is lekker gesmeerd, hoor.",
+      "category": "Food",
+      "generated_at": "2026-12-29T16:39:07.360529"
+    },
+    {
+      "english": "These fries are crispy, not greasy.",
+      "dutch": "Deze friet is knapperig, niet vet.",
+      "transliteration": "Deze friet is knapperig, niet vet.",
+      "category": "Food",
+      "generated_at": "2026-12-29T16:39:07.360541"
+    },
+    {
+      "english": "That soup is thick and hearty.",
+      "dutch": "Die soep is dik en vullend.",
+      "transliteration": "Die soep is dik en vullend.",
+      "category": "Food",
+      "generated_at": "2026-12-29T16:39:07.360543"
     }
   ],
-  "last_updated": "2026-12-29T03:06:42.975838"
+  "last_updated": "2026-12-29T16:39:07.360545"
 }
