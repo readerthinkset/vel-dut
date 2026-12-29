@@ -28636,7 +28636,28 @@
       "transliteration": "Die soep is dik en vullend.",
       "category": "Food",
       "generated_at": "2026-12-29T16:39:07.360543"
+    },
+    {
+      "english": "These colors really lift my mood.",
+      "dutch": "Deze kleuren maken me echt blij.",
+      "transliteration": "Dzeh-khloor-en mak-en me ejt blij",
+      "category": "Clothes",
+      "generated_at": "2026-12-29T21:29:52.325030"
+    },
+    {
+      "english": "This jacket keeps the chill out.",
+      "dutch": "Deze jas houdt de kou buiten.",
+      "transliteration": "Dzeh-uh yas houdt de kou bow-ten",
+      "category": "Clothes",
+      "generated_at": "2026-12-29T21:29:52.325042"
+    },
+    {
+      "english": "That coat looks smart on you.",
+      "dutch": "Die jas staat je netjes.",
+      "transliteration": "Die yas staht je neht-jes",
+      "category": "Clothes",
+      "generated_at": "2026-12-29T21:29:52.325044"
     }
   ],
-  "last_updated": "2026-12-29T16:39:07.360545"
+  "last_updated": "2026-12-29T21:29:52.325046"
 }
