@@ -28657,7 +28657,28 @@
       "transliteration": "Die yas staht je neht-jes",
       "category": "Clothes",
       "generated_at": "2026-12-29T21:29:52.325044"
+    },
+    {
+      "english": "The birds start up early today.",
+      "dutch": "De vogels zijn vroeg begonnen vandaag.",
+      "transliteration": "De vor- kels zijn vroeg be-gon-nen van-daag",
+      "category": "Nature",
+      "generated_at": "2026-12-30T01:26:49.540004"
+    },
+    {
+      "english": "A soft mist hangs over the meadow.",
+      "dutch": "Er hangt een zachte mist boven de wei.",
+      "transliteration": "Er hangt een za-chte mist bo-ven de wei",
+      "category": "Nature",
+      "generated_at": "2026-12-30T01:26:49.540020"
+    },
+    {
+      "english": "The grass looks brighter after the rain.",
+      "dutch": "Het gras ziet er frisser uit na regen.",
+      "transliteration": "Het gras ziet er fris- ser uit na re-gen",
+      "category": "Nature",
+      "generated_at": "2026-12-30T01:26:49.540021"
     }
   ],
-  "last_updated": "2026-12-29T21:29:52.325046"
+  "last_updated": "2026-12-30T01:26:49.540023"
 }
