@@ -28678,7 +28678,28 @@
       "transliteration": "Het gras ziet er fris- ser uit na re-gen",
       "category": "Nature",
       "generated_at": "2026-12-30T01:26:49.540021"
+    },
+    {
+      "english": "Nice, you’re getting the word right.",
+      "dutch": "Leuk, je zegt het woord goed.",
+      "transliteration": "Luk, je zegt het woord goed.",
+      "category": "Success",
+      "generated_at": "2026-12-30T16:39:10.191222"
+    },
+    {
+      "english": "Good, keep going, don’t stop now.",
+      "dutch": "Goed zo, ga door, stop niet.",
+      "transliteration": "Goed zo, ga door, stop niet.",
+      "category": "Success",
+      "generated_at": "2026-12-30T16:39:10.191238"
+    },
+    {
+      "english": "That sounds natural, great choice.",
+      "dutch": "Dat klinkt natuurlijk, goede keuze.",
+      "transliteration": "Dat klinkt natuurlijk, goede keuze.",
+      "category": "Success",
+      "generated_at": "2026-12-30T16:39:10.191240"
     }
   ],
-  "last_updated": "2026-12-30T01:26:49.540023"
+  "last_updated": "2026-12-30T16:39:10.191243"
 }
