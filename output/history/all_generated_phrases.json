@@ -28699,7 +28699,28 @@
       "transliteration": "Dat klinkt natuurlijk, goede keuze.",
       "category": "Success",
       "generated_at": "2026-12-30T16:39:10.191240"
+    },
+    {
+      "english": "Hi, can I order at the counter?",
+      "dutch": "Hoi, mag ik bestellen bij de balie?",
+      "transliteration": "Hoi, mag ik bestel-len bij de bali-e?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-30T20:21:03.593970"
+    },
+    {
+      "english": "What kind of milk do you have?",
+      "dutch": "Welke soorten melk hebben jullie?",
+      "transliteration": "Welk-uh soorten melk heb-ben jul-lie?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-30T20:21:03.593987"
+    },
+    {
+      "english": "Do you have decaf coffee today?",
+      "dutch": "Hebben jullie vandaag ook decaf?",
+      "transliteration": "Heb-ben jul-lie van-daag ook de-caf?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-30T20:21:03.593989"
     }
   ],
-  "last_updated": "2026-12-30T16:39:10.191243"
+  "last_updated": "2026-12-30T20:21:03.593991"
 }
