@@ -28762,7 +28762,28 @@
       "transliteration": "Houd het sim-pel, ik ben aan het le-ren.",
       "category": "Purpose",
       "generated_at": "2026-12-31T16:33:08.657752"
+    },
+    {
+      "english": "I need to restart my phone, please.",
+      "dutch": "Ik moet mijn telefoon even herstarten, oké.",
+      "transliteration": "Ik moet miin telefoon eeven herstarten, oké.",
+      "category": "Technology",
+      "generated_at": "2026-12-31T20:38:21.716278"
+    },
+    {
+      "english": "Please connect, I'm waiting for it.",
+      "dutch": "Verbind even, ik wacht erop.",
+      "transliteration": "Verbind eeven, ik wacht erop.",
+      "category": "Technology",
+      "generated_at": "2026-12-31T20:38:21.716294"
+    },
+    {
+      "english": "The app froze again, it's annoying.",
+      "dutch": "De app hangt weer vast, irritant.",
+      "transliteration": "De app hangt weer vast, irritant.",
+      "category": "Technology",
+      "generated_at": "2026-12-31T20:38:21.716296"
     }
   ],
-  "last_updated": "2026-12-31T16:33:08.657753"
+  "last_updated": "2026-12-31T20:38:21.716298"
 }
