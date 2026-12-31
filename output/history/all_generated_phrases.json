@@ -28741,7 +28741,28 @@
       "transliteration": "Nog niet stoppen, doorzetten maar.",
       "category": "Perseverance",
       "generated_at": "2026-12-31T01:12:07.216285"
+    },
+    {
+      "english": "I want to speak Dutch with confidence.",
+      "dutch": "Ik wil met vertrouwen Nederlands praten.",
+      "transliteration": "Ik wil met vertrou-wen Neder-lands praten.",
+      "category": "Purpose",
+      "generated_at": "2026-12-31T16:33:08.657734"
+    },
+    {
+      "english": "I’m ready to understand everyday Dutch.",
+      "dutch": "Ik ben klaar om alledaags Nederlands te begrijpen.",
+      "transliteration": "Ik ben klaar om alledaags Neder-lands te begrijpen.",
+      "category": "Purpose",
+      "generated_at": "2026-12-31T16:33:08.657750"
+    },
+    {
+      "english": "Let’s keep it simple, I’m learning.",
+      "dutch": "Houd het simpel, ik ben aan het leren.",
+      "transliteration": "Houd het sim-pel, ik ben aan het le-ren.",
+      "category": "Purpose",
+      "generated_at": "2026-12-31T16:33:08.657752"
     }
   ],
-  "last_updated": "2026-12-31T01:12:07.216287"
+  "last_updated": "2026-12-31T16:33:08.657753"
 }
