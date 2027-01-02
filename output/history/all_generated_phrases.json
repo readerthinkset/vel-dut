@@ -28867,7 +28867,28 @@
       "transliteration": "Heb je even tijd, alsjeblieft",
       "category": "Common Expressions",
       "generated_at": "2027-01-02T01:24:26.261863"
+    },
+    {
+      "english": "Can you help me, please?",
+      "dutch": "Kun je me helpen, alsjeblieft?",
+      "transliteration": "Kun je me helpen, alstublieft?",
+      "category": "Basic Phrases",
+      "generated_at": "2027-01-02T15:31:24.807351"
+    },
+    {
+      "english": "I lost my keys somewhere.",
+      "dutch": "Ik ben mijn sleutels kwijt.",
+      "transliteration": "Ik ben mijn sleutels kwijt.",
+      "category": "Basic Phrases",
+      "generated_at": "2027-01-02T15:31:24.807366"
+    },
+    {
+      "english": "I need this fixed today.",
+      "dutch": "Ik moet dit vandaag laten maken.",
+      "transliteration": "Ik moet dit vandaag laten maken.",
+      "category": "Basic Phrases",
+      "generated_at": "2027-01-02T15:31:24.807367"
     }
   ],
-  "last_updated": "2027-01-02T01:24:26.261865"
+  "last_updated": "2027-01-02T15:31:24.807369"
 }
